@@ -2,7 +2,7 @@
 
 **Team Name:** Hexora
 
-**Developed By:** Ankita Syam, Aqsa Fathima, Anwa A V
+**Team Members:** Ankita Syam, Aqsa Fathima, Anwa A V
 
 ## Overview
 CareerCompass is a web application that guides students through career
