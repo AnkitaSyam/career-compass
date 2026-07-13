@@ -731,6 +731,11 @@ async function displayCareerMatches() {
   const container = document.getElementById('careers-results-container');
   if (!container) return;
 
+  const resultsMeta = document.querySelector('#wizard-step-3 .results-meta');
+  if (resultsMeta) {
+    resultsMeta.innerHTML = `Showing matches for <strong>${appState.wizard.selectedPath || ''}</strong> with interests: <strong>${appState.wizard.selectedInterests.join(', ') || ''}</strong>`;
+  }
+
   // Show skeleton loader
   container.innerHTML = `
     <div class="skeleton-card">
